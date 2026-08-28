@@ -1,0 +1,39 @@
+﻿{
+    "normal":  [
+                   "flame_sword",
+                   "wooden_bow",
+                   "poison_bottle",
+                   "blue_potion",
+                   "leather_boots",
+                   "round_shield",
+                   "fire_rune",
+                   "emerald",
+                   "bone",
+                   "burning_core",
+                   "venom_needle",
+                   "guard_blade",
+                   "thorn_shield"
+               ],
+    "elite":  [
+                  "small_bell",
+                  "golden_key",
+                  "toxic_vial",
+                  "kite_shield",
+                  "great_shield",
+                  "emerald",
+                  "poison_bottle",
+                  "round_shield",
+                  "burning_core",
+                  "venom_needle",
+                  "thorn_shield",
+                  "guard_blade"
+              ],
+    "boss":  [
+                 "inferno_blade",
+                 "great_shield",
+                 "venom_ring",
+                 "sunfire_saber",
+                 "plague_mask",
+                 "war_banner"
+             ]
+}

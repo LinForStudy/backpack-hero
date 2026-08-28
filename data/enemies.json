@@ -1,0 +1,218 @@
+[
+    {
+        "id":  "slime",
+        "name":  "跳跳史莱姆",
+        "tier":  "normal",
+        "max_hp":  42,
+        "attack":  6,
+        "armor":  0,
+        "reward_gold":  8,
+        "intent_pool":  [
+                            {
+                                "type":  "attack",
+                                "value":  6,
+                                "text":  "攻击 6"
+                            }
+                        ]
+    },
+    {
+        "id":  "rat_thief",
+        "name":  "偷粮鼠",
+        "tier":  "normal",
+        "max_hp":  36,
+        "attack":  7,
+        "armor":  0,
+        "reward_gold":  9,
+        "intent_pool":  [
+                            {
+                                "type":  "attack",
+                                "value":  7,
+                                "text":  "攻击 7"
+                            },
+                            {
+                                "type":  "block",
+                                "value":  4,
+                                "text":  "获得 4 护甲"
+                            }
+                        ]
+    },
+    {
+        "id":  "moss_guard",
+        "name":  "苔藓守卫",
+        "tier":  "normal",
+        "max_hp":  58,
+        "attack":  5,
+        "armor":  3,
+        "reward_gold":  10,
+        "intent_pool":  [
+                            {
+                                "type":  "attack_and_block",
+                                "damage":  5,
+                                "block":  4,
+                                "text":  "攻击 5 并护甲 4"
+                            }
+                        ]
+    },
+    {
+        "id":  "candle_imp",
+        "name":  "烛火小鬼",
+        "tier":  "normal",
+        "max_hp":  48,
+        "attack":  8,
+        "armor":  0,
+        "reward_gold":  11,
+        "intent_pool":  [
+                            {
+                                "type":  "attack",
+                                "value":  8,
+                                "text":  "攻击 8"
+                            }
+                        ]
+    },
+    {
+        "id":  "thorn_bug",
+        "name":  "荆棘甲虫",
+        "tier":  "normal",
+        "max_hp":  64,
+        "attack":  6,
+        "armor":  5,
+        "reward_gold":  12,
+        "intent_pool":  [
+                            {
+                                "type":  "block",
+                                "value":  6,
+                                "text":  "获得 6 护甲"
+                            },
+                            {
+                                "type":  "attack",
+                                "value":  6,
+                                "text":  "攻击 6"
+                            }
+                        ]
+    },
+    {
+        "id":  "lost_squire",
+        "name":  "迷路侍从",
+        "tier":  "normal",
+        "max_hp":  70,
+        "attack":  9,
+        "armor":  2,
+        "reward_gold":  13,
+        "intent_pool":  [
+                            {
+                                "type":  "attack",
+                                "value":  9,
+                                "text":  "攻击 9"
+                            }
+                        ]
+    },
+    {
+        "id":  "jar_mimic",
+        "name":  "陶罐拟怪",
+        "tier":  "normal",
+        "max_hp":  76,
+        "attack":  10,
+        "armor":  0,
+        "reward_gold":  14,
+        "intent_pool":  [
+                            {
+                                "type":  "attack_and_block",
+                                "damage":  8,
+                                "block":  5,
+                                "text":  "攻击 8 并护甲 5"
+                            }
+                        ]
+    },
+    {
+        "id":  "goblin_scout",
+        "name":  "地精斥候",
+        "tier":  "normal",
+        "max_hp":  82,
+        "attack":  11,
+        "armor":  1,
+        "reward_gold":  16,
+        "intent_pool":  [
+                            {
+                                "type":  "attack",
+                                "value":  11,
+                                "text":  "攻击 11"
+                            },
+                            {
+                                "type":  "block",
+                                "value":  5,
+                                "text":  "获得 5 护甲"
+                            }
+                        ]
+    },
+    {
+        "id":  "goblin_captain",
+        "name":  "哥布林队长",
+        "tier":  "elite",
+        "max_hp":  120,
+        "attack":  12,
+        "armor":  0,
+        "reward_gold":  28,
+        "intent_pool":  [
+                            {
+                                "type":  "attack",
+                                "value":  12,
+                                "text":  "攻击 12"
+                            },
+                            {
+                                "type":  "attack_and_block",
+                                "damage":  8,
+                                "block":  5,
+                                "text":  "攻击 8 并护甲 5"
+                            }
+                        ]
+    },
+    {
+        "id":  "crystal_ogre",
+        "name":  "水晶巨人",
+        "tier":  "elite",
+        "max_hp":  150,
+        "attack":  15,
+        "armor":  6,
+        "reward_gold":  34,
+        "intent_pool":  [
+                            {
+                                "type":  "attack",
+                                "value":  15,
+                                "text":  "重击 15"
+                            },
+                            {
+                                "type":  "block",
+                                "value":  10,
+                                "text":  "结晶护甲 10"
+                            }
+                        ]
+    },
+    {
+        "id":  "boss_pack_drake",
+        "name":  "贪箱幼龙",
+        "tier":  "boss",
+        "max_hp":  250,
+        "attack":  18,
+        "armor":  10,
+        "reward_gold":  80,
+        "intent_pool":  [
+                            {
+                                "type":  "attack_burn",
+                                "value":  14,
+                                "burn":  2,
+                                "text":  "喷火 14 并灼烧 2"
+                            },
+                            {
+                                "type":  "block",
+                                "value":  14,
+                                "text":  "盘护宝箱 14"
+                            },
+                            {
+                                "type":  "attack_and_block",
+                                "damage":  16,
+                                "block":  10,
+                                "text":  "扑击 16 并护甲 10"
+                            }
+                        ]
+    }
+]

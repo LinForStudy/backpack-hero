@@ -1,0 +1,624 @@
+﻿[
+    {
+        "id":  "iron_sword",
+        "name":  "铁剑",
+        "type":  "weapon",
+        "rarity":  "common",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "damage":  6
+                        },
+        "description":  "每回合造成 6 点伤害。",
+        "tags":  [
+                     "weapon",
+                     "sword"
+                 ]
+    },
+    {
+        "id":  "flame_sword",
+        "name":  "火焰剑",
+        "type":  "weapon",
+        "rarity":  "rare",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "damage":  8
+                        },
+        "synergy":  [
+                        {
+                            "condition":  {
+                                              "adjacent_tag":  "fire_rune"
+                                          },
+                            "effect":  {
+                                           "add_burn":  2
+                                       },
+                            "text":  "相邻火符文时，攻击附加 2 层燃烧。"
+                        }
+                    ],
+        "description":  "造成 8 点伤害。相邻火符文时附加燃烧。",
+        "tags":  [
+                     "weapon",
+                     "sword",
+                     "fire"
+                 ]
+    },
+    {
+        "id":  "round_shield",
+        "name":  "小圆盾",
+        "type":  "armor",
+        "rarity":  "common",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "armor":  3
+                        },
+        "description":  "每回合获得 3 点护甲。",
+        "tags":  [
+                     "armor",
+                     "shield"
+                 ]
+    },
+    {
+        "id":  "red_potion",
+        "name":  "红药水",
+        "type":  "potion",
+        "rarity":  "common",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "heal":  15,
+                            "hp_below":  0.4,
+                            "once_per_battle":  true
+                        },
+        "description":  "生命低于 40% 时自动回复 15 点生命，每场战斗一次。",
+        "tags":  [
+                     "potion",
+                     "heal"
+                 ]
+    },
+    {
+        "id":  "blue_potion",
+        "name":  "蓝药水",
+        "type":  "potion",
+        "rarity":  "common",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "energy":  10
+                        },
+        "description":  "恢复 10 点能量。MVP 中作为触发展示。",
+        "tags":  [
+                     "potion",
+                     "energy"
+                 ]
+    },
+    {
+        "id":  "fire_rune",
+        "name":  "火符文",
+        "type":  "rune",
+        "rarity":  "common",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+
+                        },
+        "description":  "相邻武器攻击时附加燃烧。",
+        "tags":  [
+                     "rune",
+                     "fire_rune",
+                     "fire"
+                 ]
+    },
+    {
+        "id":  "emerald",
+        "name":  "绿宝石",
+        "type":  "gem",
+        "rarity":  "common",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "adjacent_weapon_damage":  2
+                        },
+        "description":  "相邻剑或弓攻击 +2，木弓额外 +3。",
+        "tags":  [
+                     "gem",
+                     "emerald"
+                 ]
+    },
+    {
+        "id":  "wooden_bow",
+        "name":  "木弓",
+        "type":  "weapon",
+        "rarity":  "common",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "damage":  10,
+                            "every_turns":  2
+                        },
+        "description":  "每 2 回合造成 10 点伤害。相邻绿宝石时伤害 +3。",
+        "tags":  [
+                     "weapon",
+                     "bow"
+                 ]
+    },
+    {
+        "id":  "leather_boots",
+        "name":  "皮靴",
+        "type":  "armor",
+        "rarity":  "common",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "dodge_rate":  0.05
+                        },
+        "description":  "闪避 +5%。",
+        "tags":  [
+                     "armor",
+                     "boots"
+                 ]
+    },
+    {
+        "id":  "poison_bottle",
+        "name":  "毒瓶",
+        "type":  "poison",
+        "rarity":  "common",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "poison":  1
+                        },
+        "description":  "每回合给敌人施加 1 层中毒。相邻毒瓶额外 +1。",
+        "tags":  [
+                     "poison",
+                     "poison_bottle"
+                 ]
+    },
+    {
+        "id":  "golden_key",
+        "name":  "金钥匙",
+        "type":  "special",
+        "rarity":  "rare",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "chest_quality":  1,
+                            "next_weapon_bonus":  4
+                        },
+        "description":  "若排在武器前面扫描，则为下一件武器提供 +4 伤害。",
+        "tags":  [
+                     "special",
+                     "key"
+                 ]
+    },
+    {
+        "id":  "coin_pile",
+        "name":  "金币堆",
+        "type":  "resource",
+        "rarity":  "common",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "bonus_gold":  8
+                        },
+        "description":  "战斗结束获得额外金币。",
+        "tags":  [
+                     "resource",
+                     "gold"
+                 ]
+    },
+    {
+        "id":  "mushroom",
+        "name":  "蘑菇",
+        "type":  "consumable",
+        "rarity":  "common",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "random_start_effect":  true
+                        },
+        "description":  "战斗开始时随机获得治疗或中毒效果。",
+        "tags":  [
+                     "consumable",
+                     "mushroom"
+                 ]
+    },
+    {
+        "id":  "small_bell",
+        "name":  "小铃铛",
+        "type":  "special",
+        "rarity":  "rare",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "buff_every_turns":  3,
+                            "same_row_weapon_damage":  2
+                        },
+        "description":  "同一行的武器伤害 +2，每 3 回合额外获得 4 点护甲。",
+        "tags":  [
+                     "special",
+                     "bell"
+                 ]
+    },
+    {
+        "id":  "bone",
+        "name":  "骨头",
+        "type":  "material",
+        "rarity":  "common",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+
+                        },
+        "description":  "后续用于召唤流派，MVP 阶段作为普通材料。",
+        "tags":  [
+                     "material",
+                     "bone"
+                 ]
+    },
+    {
+        "id":  "steel_sword",
+        "name":  "钢剑",
+        "type":  "weapon",
+        "rarity":  "rare",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "damage":  10
+                        },
+        "description":  "三把铁剑熔炼而成，每回合造成 10 点伤害。",
+        "tags":  [
+                     "weapon",
+                     "sword",
+                     "steel"
+                 ]
+    },
+    {
+        "id":  "emerald_bow",
+        "name":  "翡翠弓",
+        "type":  "weapon",
+        "rarity":  "rare",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "damage":  12,
+                            "every_turns":  2
+                        },
+        "description":  "每 2 回合造成 12 点伤害，自带绿宝石加成。",
+        "tags":  [
+                     "weapon",
+                     "bow",
+                     "emerald"
+                 ]
+    },
+    {
+        "id":  "emerald_sword",
+        "name":  "翡翠剑",
+        "type":  "weapon",
+        "rarity":  "rare",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "damage":  8
+                        },
+        "description":  "造成 8 点伤害，自带绿宝石伤害加成效果。",
+        "tags":  [
+                     "weapon",
+                     "sword",
+                     "emerald"
+                 ]
+    },
+    {
+        "id":  "kite_shield",
+        "name":  "鸢盾",
+        "type":  "armor",
+        "rarity":  "rare",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "armor":  5
+                        },
+        "description":  "每回合获得 5 点护甲。",
+        "tags":  [
+                     "armor",
+                     "shield"
+                 ]
+    },
+    {
+        "id":  "great_shield",
+        "name":  "大盾",
+        "type":  "armor",
+        "rarity":  "epic",
+        "shape":  [
+                      [
+                          1
+                      ],
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "armor":  7,
+                            "dodge_rate":  0.08,
+                            "retaliate":  3
+                        },
+        "description":  "每回合获得 7 点护甲、闪避 +8%，受击后反击 3 点伤害。",
+        "tags":  [
+                     "armor",
+                     "shield"
+                 ]
+    },
+    {
+        "id":  "toxic_vial",
+        "name":  "剧毒瓶",
+        "type":  "poison",
+        "rarity":  "rare",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "poison":  2
+                        },
+        "description":  "每回合施加 2 层中毒，相邻毒瓶额外 +1。",
+        "tags":  [
+                     "poison",
+                     "poison_bottle"
+                 ]
+    },
+    {
+        "id":  "inferno_blade",
+        "name":  "炼狱之刃",
+        "type":  "weapon",
+        "rarity":  "epic",
+        "shape":  [
+                      [
+                          1,
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "damage":  12,
+                            "add_burn":  3
+                        },
+        "description":  "造成 12 点伤害，攻击附加 3 层燃烧。",
+        "tags":  [
+                     "weapon",
+                     "sword",
+                     "fire"
+                 ]
+    },
+    {
+        "id":  "venom_ring",
+        "name":  "剧毒指环",
+        "type":  "poison",
+        "rarity":  "epic",
+        "shape":  [
+                      [
+                          1,
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "poison":  3,
+                            "armor":  2,
+                            "adjacent_poison_bonus":  1
+                        },
+        "description":  "每回合施加 3 层中毒并获得 2 点护甲，周围毒物额外 +1 层中毒。",
+        "tags":  [
+                     "poison",
+                     "poison_bottle",
+                     "armor"
+                 ]
+    },
+    {
+        "id":  "burning_core",
+        "name":  "燃烧核心",
+        "type":  "rune",
+        "rarity":  "rare",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+
+                        },
+        "description":  "火焰路线材料。相邻武器仍按火符文逻辑附加燃烧。",
+        "tags":  [
+                     "rune",
+                     "fire_rune",
+                     "fire",
+                     "core"
+                 ]
+    },
+    {
+        "id":  "sunfire_saber",
+        "name":  "日炎弯刀",
+        "type":  "weapon",
+        "rarity":  "epic",
+        "shape":  [
+                      [
+                          1,
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "damage":  14,
+                            "add_burn":  4
+                        },
+        "description":  "造成 14 点伤害，攻击附加 4 层燃烧。适合火焰爆发终局。",
+        "tags":  [
+                     "weapon",
+                     "sword",
+                     "fire"
+                 ]
+    },
+    {
+        "id":  "venom_needle",
+        "name":  "淬毒针",
+        "type":  "poison",
+        "rarity":  "rare",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "poison":  2
+                        },
+        "description":  "每回合施加 2 层中毒；贴近毒瓶时叠毒更快。",
+        "tags":  [
+                     "poison",
+                     "poison_bottle"
+                 ]
+    },
+    {
+        "id":  "plague_mask",
+        "name":  "瘟疫面具",
+        "type":  "poison",
+        "rarity":  "epic",
+        "shape":  [
+                      [
+                          1
+                      ],
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "poison":  3,
+                            "armor":  3,
+                            "adjacent_poison_bonus":  1
+                        },
+        "description":  "每回合施加 3 层中毒并获得 3 点护甲，周围毒物额外提高叠毒。",
+        "tags":  [
+                     "poison",
+                     "poison_bottle",
+                     "armor"
+                 ]
+    },
+    {
+        "id":  "thorn_shield",
+        "name":  "荆棘盾",
+        "type":  "armor",
+        "rarity":  "rare",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "armor":  5,
+                            "retaliate":  2
+                        },
+        "description":  "每回合获得 5 点护甲，受击后反击 2 点伤害。",
+        "tags":  [
+                     "armor",
+                     "shield"
+                 ]
+    },
+    {
+        "id":  "guard_blade",
+        "name":  "卫戍短刃",
+        "type":  "weapon",
+        "rarity":  "rare",
+        "shape":  [
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "damage":  9
+                        },
+        "description":  "造成 9 点伤害。和盾牌路线搭配时更容易稳定推进。",
+        "tags":  [
+                     "weapon",
+                     "sword",
+                     "shield"
+                 ]
+    },
+    {
+        "id":  "war_banner",
+        "name":  "战旗",
+        "type":  "special",
+        "rarity":  "epic",
+        "shape":  [
+                      [
+                          1
+                      ],
+                      [
+                          1
+                      ]
+                  ],
+        "base_effect":  {
+                            "buff_every_turns":  3,
+                            "same_row_weapon_damage":  3
+                        },
+        "description":  "同一行武器伤害 +3，每 3 回合额外获得 4 点护甲。",
+        "tags":  [
+                     "special",
+                     "bell",
+                     "banner"
+                 ]
+    }
+]

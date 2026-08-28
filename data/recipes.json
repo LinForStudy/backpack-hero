@@ -1,0 +1,266 @@
+﻿[
+    {
+        "id":  "recipe_flame_sword",
+        "name":  "火焰剑铸造",
+        "inputs":  [
+                       {
+                           "item_id":  "iron_sword"
+                       },
+                       {
+                           "item_id":  "fire_rune"
+                       }
+                   ],
+        "output":  "flame_sword",
+        "description":  "铁剑 + 火符文 → 火焰剑"
+    },
+    {
+        "id":  "recipe_steel_sword",
+        "name":  "钢剑锻造",
+        "inputs":  [
+                       {
+                           "item_id":  "iron_sword"
+                       },
+                       {
+                           "item_id":  "iron_sword"
+                       },
+                       {
+                           "item_id":  "iron_sword"
+                       }
+                   ],
+        "output":  "steel_sword",
+        "description":  "三把铁剑熔炼 → 钢剑"
+    },
+    {
+        "id":  "recipe_emerald_bow",
+        "name":  "翡翠弓",
+        "inputs":  [
+                       {
+                           "item_id":  "wooden_bow"
+                       },
+                       {
+                           "item_id":  "emerald"
+                       }
+                   ],
+        "output":  "emerald_bow",
+        "description":  "木弓 + 绿宝石 → 翡翠弓"
+    },
+    {
+        "id":  "recipe_emerald_sword",
+        "name":  "翡翠剑",
+        "inputs":  [
+                       {
+                           "item_id":  "iron_sword"
+                       },
+                       {
+                           "item_id":  "emerald"
+                       }
+                   ],
+        "output":  "emerald_sword",
+        "description":  "铁剑 + 绿宝石 → 翡翠剑"
+    },
+    {
+        "id":  "recipe_kite_shield",
+        "name":  "鸢盾",
+        "inputs":  [
+                       {
+                           "item_id":  "round_shield"
+                       },
+                       {
+                           "item_id":  "round_shield"
+                       }
+                   ],
+        "output":  "kite_shield",
+        "description":  "两面小圆盾 → 鸢盾"
+    },
+    {
+        "id":  "recipe_great_shield",
+        "name":  "大盾",
+        "inputs":  [
+                       {
+                           "item_id":  "round_shield"
+                       },
+                       {
+                           "item_id":  "leather_boots"
+                       }
+                   ],
+        "output":  "great_shield",
+        "description":  "小圆盾 + 皮靴 → 大盾"
+    },
+    {
+        "id":  "recipe_toxic_vial",
+        "name":  "剧毒瓶",
+        "inputs":  [
+                       {
+                           "item_id":  "poison_bottle"
+                       },
+                       {
+                           "item_id":  "poison_bottle"
+                       }
+                   ],
+        "output":  "toxic_vial",
+        "description":  "两个毒瓶 → 剧毒瓶"
+    },
+    {
+        "id":  "recipe_inferno_blade",
+        "name":  "炼狱之刃",
+        "inputs":  [
+                       {
+                           "item_id":  "flame_sword"
+                       },
+                       {
+                           "item_id":  "emerald"
+                       }
+                   ],
+        "output":  "inferno_blade",
+        "description":  "火焰剑 + 绿宝石 → 炼狱之刃"
+    },
+    {
+        "id":  "recipe_venom_ring",
+        "name":  "剧毒指环",
+        "inputs":  [
+                       {
+                           "item_id":  "poison_bottle"
+                       },
+                       {
+                           "item_id":  "bone"
+                       }
+                   ],
+        "output":  "venom_ring",
+        "description":  "毒瓶 + 骨头 → 剧毒指环"
+    },
+    {
+        "id":  "recipe_burning_core",
+        "name":  "燃烧核心",
+        "inputs":  [
+                       {
+                           "item_id":  "fire_rune"
+                       },
+                       {
+                           "item_id":  "fire_rune"
+                       }
+                   ],
+        "output":  "burning_core",
+        "description":  "两个火符文 → 燃烧核心"
+    },
+    {
+        "id":  "recipe_inferno_blade_core",
+        "name":  "核心炼狱刃",
+        "inputs":  [
+                       {
+                           "item_id":  "flame_sword"
+                       },
+                       {
+                           "item_id":  "burning_core"
+                       }
+                   ],
+        "output":  "inferno_blade",
+        "description":  "火焰剑 + 燃烧核心 → 炼狱之刃"
+    },
+    {
+        "id":  "recipe_sunfire_saber",
+        "name":  "日炎弯刀",
+        "inputs":  [
+                       {
+                           "item_id":  "inferno_blade"
+                       },
+                       {
+                           "item_id":  "burning_core"
+                       },
+                       {
+                           "item_id":  "small_bell"
+                       }
+                   ],
+        "output":  "sunfire_saber",
+        "description":  "炼狱之刃 + 燃烧核心 + 小铃铛 → 日炎弯刀"
+    },
+    {
+        "id":  "recipe_venom_needle",
+        "name":  "淬毒针",
+        "inputs":  [
+                       {
+                           "item_id":  "poison_bottle"
+                       },
+                       {
+                           "item_id":  "emerald"
+                       }
+                   ],
+        "output":  "venom_needle",
+        "description":  "毒瓶 + 绿宝石 → 淬毒针"
+    },
+    {
+        "id":  "recipe_plague_mask",
+        "name":  "瘟疫面具",
+        "inputs":  [
+                       {
+                           "item_id":  "toxic_vial"
+                       },
+                       {
+                           "item_id":  "bone"
+                       },
+                       {
+                           "item_id":  "leather_boots"
+                       }
+                   ],
+        "output":  "plague_mask",
+        "description":  "剧毒瓶 + 骨头 + 皮靴 → 瘟疫面具"
+    },
+    {
+        "id":  "recipe_venom_ring_vial",
+        "name":  "剧毒指环改良",
+        "inputs":  [
+                       {
+                           "item_id":  "toxic_vial"
+                       },
+                       {
+                           "item_id":  "bone"
+                       }
+                   ],
+        "output":  "venom_ring",
+        "description":  "剧毒瓶 + 骨头 → 剧毒指环"
+    },
+    {
+        "id":  "recipe_thorn_shield",
+        "name":  "荆棘盾",
+        "inputs":  [
+                       {
+                           "item_id":  "round_shield"
+                       },
+                       {
+                           "item_id":  "bone"
+                       }
+                   ],
+        "output":  "thorn_shield",
+        "description":  "小圆盾 + 骨头 → 荆棘盾"
+    },
+    {
+        "id":  "recipe_guard_blade",
+        "name":  "卫戍短刃",
+        "inputs":  [
+                       {
+                           "item_id":  "iron_sword"
+                       },
+                       {
+                           "item_id":  "round_shield"
+                       }
+                   ],
+        "output":  "guard_blade",
+        "description":  "铁剑 + 小圆盾 → 卫戍短刃"
+    },
+    {
+        "id":  "recipe_war_banner",
+        "name":  "战旗",
+        "inputs":  [
+                       {
+                           "item_id":  "small_bell"
+                       },
+                       {
+                           "item_id":  "steel_sword"
+                       },
+                       {
+                           "item_id":  "emerald"
+                       }
+                   ],
+        "output":  "war_banner",
+        "description":  "小铃铛 + 钢剑 + 绿宝石 → 战旗"
+    }
+]
